@@ -1,0 +1,12 @@
+{
+  "version": "teste-20261227-200418",
+  "changelog": "Teste de publicacao",
+  "deleteRemoved": true,
+  "files": [
+    {
+      "path": "LEIAME.txt",
+      "sha256": "be457c97f9362bacea4d386ec78f324cc499522430472721c17c929586e226b6",
+      "size": 36
+    }
+  ]
+}
