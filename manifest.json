@@ -1,12 +1,11 @@
 {
-  "version": "teste-20261227-200418",
-  "changelog": "Teste de publicacao",
+  "version": "1.0.0",
+  "changelog": "Primeira versao do mod Stumble Star.",
   "deleteRemoved": true,
-  "files": [
-    {
-      "path": "LEIAME.txt",
-      "sha256": "be457c97f9362bacea4d386ec78f324cc499522430472721c17c929586e226b6",
-      "size": 36
-    }
-  ]
+  "archive": {
+    "url": "https://github.com/dkz393183-cmd/stumblestar-launcher/releases/download/mod-1.0.0/stumblestar-mod.zip",
+    "sha256": "d2e692fcd85fd0c40a14d049dde5706cceff901108534f3a26859fcd0e2ed5c7",
+    "size": 25874348
+  },
+  "files": []
 }
